@@ -25,6 +25,25 @@ Newest day first. 12 day(s) logged.
 
 No setup forming: NVDA
 
+## 10:01 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: fresh breakout; correction has not started yet
+- **QQQ**: no entry: fresh breakout; correction has not started yet
+- **AAPL**: no entry: fresh breakout; correction has not started yet
+- **MSFT**: no entry: pullback broke back through the key level; setup invalid
+- **AMD**: no entry: fresh breakout; correction has not started yet
+- **AMZN**: no entry: fresh breakout; correction has not started yet
+- **META**: no entry: fresh breakout; correction has not started yet
+- **GOOGL**: no entry: fresh breakout; correction has not started yet
+- **TSLA**: no entry: correction under way; waiting for more 15m bars
+
+No setup forming: NVDA
+
 ---
 
 # Trading diary: Friday, November 27, 2026
