@@ -402,6 +402,10 @@ Newest day first. 13 day(s) logged.
 - **GOOGL**: no entry: correction under way; waiting for more 15m bars
 - **TSLA**: no entry: pullback only 21% deep so far (needs 30%+)
 
+## 15:16 ET · PAPER
+**Skipped: Within the last 45 min of the session; no new entries.**
+
+
 ---
 
 # Trading diary: Monday, November 30, 2026
