@@ -114,6 +114,24 @@ Newest day first. 13 day(s) logged.
 - **GOOGL**: no entry: correction under way; waiting for more 15m bars
 - **TSLA**: no entry: fresh breakout; correction has not started yet
 
+## 11:16 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: fresh breakout; correction has not started yet
+- **QQQ**: no entry: fresh breakout; correction has not started yet
+- **AAPL**: no entry: pullback broke back through the key level; setup invalid
+- **MSFT**: no entry: pullback broke back through the key level; setup invalid
+- **NVDA**: no entry: correction under way; waiting for more 15m bars
+- **AMD**: no entry: fresh breakout; correction has not started yet
+- **AMZN**: no entry: 0/2 touches of the key zone; waiting
+- **META**: no entry: fresh breakout; correction has not started yet
+- **GOOGL**: no entry: correction under way; waiting for more 15m bars
+- **TSLA**: no entry: fresh breakout; correction has not started yet
+
 ---
 
 # Trading diary: Monday, November 30, 2026
