@@ -1,6 +1,28 @@
 # Trading diary: all entries
 
-Newest day first. 13 day(s) logged.
+Newest day first. 14 day(s) logged.
+
+---
+
+# Trading diary: Wednesday, December 02, 2026
+
+## 09:46 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: fresh breakout; correction has not started yet
+- **QQQ**: no entry: pullback only 26% deep so far (needs 30%+)
+- **AAPL**: no entry: pullback broke back through the key level; setup invalid
+- **MSFT**: no entry: pullback broke back through the key level; setup invalid
+- **NVDA**: no entry: 1/2 touches of the key zone; waiting
+- **AMD**: no entry: correction under way; waiting for more 15m bars
+- **AMZN**: no entry: fresh breakout; correction has not started yet
+- **META**: no entry: pullback only 17% deep so far (needs 30%+)
+- **GOOGL**: no entry: 1/2 touches of the key zone; waiting
+- **TSLA**: no entry: pullback only 21% deep so far (needs 30%+)
 
 ---
 
