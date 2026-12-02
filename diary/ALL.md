@@ -176,6 +176,25 @@ No setup forming: MSFT
 
 No setup forming: MSFT
 
+## 12:01 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: 15m closed through the key zone; setup invalid
+- **QQQ**: no entry: zone touched enough; waiting for a 15m close above the trigger high
+- **AAPL**: no entry: pullback broke back through the key level; setup invalid
+- **NVDA**: no entry: 1/2 touches of the key zone; waiting
+- **AMD**: no entry: 0/2 touches of the key zone; waiting
+- **AMZN**: no entry: 1/2 touches of the key zone; waiting
+- **META**: no entry: 1/2 touches of the key zone; waiting
+- **GOOGL**: no entry: 0/2 touches of the key zone; waiting
+- **TSLA**: no entry: 1/2 touches of the key zone; waiting
+
+No setup forming: MSFT
+
 ---
 
 # Trading diary: Tuesday, December 01, 2026
