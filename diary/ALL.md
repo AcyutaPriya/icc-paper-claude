@@ -96,6 +96,24 @@ No setup forming: AAPL, MSFT
 
 No setup forming: AAPL, MSFT
 
+## 11:01 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: 1/2 touches of the key zone; waiting
+- **QQQ**: no entry: fresh breakout; correction has not started yet
+- **NVDA**: no entry: pullback broke back through the key level; setup invalid
+- **AMD**: no entry: fresh breakout; correction has not started yet
+- **AMZN**: no entry: 0/2 touches of the key zone; waiting
+- **META**: no entry: pullback broke back through the key level; setup invalid
+- **GOOGL**: no entry: 0/2 touches of the key zone; waiting
+- **TSLA**: no entry: zone touched enough; waiting for a 15m close above the trigger high
+
+No setup forming: AAPL, MSFT
+
 ---
 
 # Trading diary: Wednesday, December 02, 2026
