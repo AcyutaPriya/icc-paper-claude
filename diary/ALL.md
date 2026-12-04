@@ -402,6 +402,10 @@ No setup forming: AAPL, MSFT
 
 No setup forming: AAPL, MSFT
 
+## 15:16 ET · PAPER
+**Skipped: Within the last 45 min of the session; no new entries.**
+
+
 ---
 
 # Trading diary: Thursday, December 03, 2026
