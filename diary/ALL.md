@@ -1,6 +1,28 @@
 # Trading diary: all entries
 
-Newest day first. 16 day(s) logged.
+Newest day first. 17 day(s) logged.
+
+---
+
+# Trading diary: Monday, December 07, 2026
+
+## 09:46 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: pullback broke back through the key level; setup invalid
+- **QQQ**: no entry: pullback broke back through the key level; setup invalid
+- **NVDA**: no entry: pullback broke back through the key level; setup invalid
+- **AMD**: no entry: pullback broke back through the key level; setup invalid
+- **AMZN**: no entry: pullback broke back through the key level; setup invalid
+- **META**: no entry: pullback broke back through the key level; setup invalid
+- **GOOGL**: no entry: pullback broke back through the key level; setup invalid
+- **TSLA**: no entry: pullback broke back through the key level; setup invalid
+
+No setup forming: AAPL, MSFT
 
 ---
 
