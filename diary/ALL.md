@@ -72,6 +72,23 @@ No setup forming: SPY, NVDA, GOOGL
 
 No setup forming: SPY, NVDA, GOOGL
 
+## 10:46 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **QQQ**: no entry: pullback broke back through the key level; setup invalid
+- **AAPL**: no entry: fresh breakout; correction has not started yet
+- **MSFT**: no entry: fresh breakout; correction has not started yet
+- **AMD**: no entry: pullback broke back through the key level; setup invalid
+- **AMZN**: no entry: pullback broke back through the key level; setup invalid
+- **META**: no entry: fresh breakout; correction has not started yet
+- **TSLA**: no entry: pullback broke back through the key level; setup invalid
+
+No setup forming: SPY, NVDA, GOOGL
+
 ---
 
 # Trading diary: Monday, December 07, 2026
