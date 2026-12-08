@@ -378,6 +378,10 @@ No setup forming: SPY, NVDA, GOOGL
 
 No setup forming: SPY, NVDA, GOOGL
 
+## 15:16 ET · PAPER
+**Skipped: Within the last 45 min of the session; no new entries.**
+
+
 ---
 
 # Trading diary: Monday, December 07, 2026
