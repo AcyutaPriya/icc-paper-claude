@@ -1,6 +1,14 @@
 # Trading diary: all entries
 
-Newest day first. 18 day(s) logged.
+Newest day first. 19 day(s) logged.
+
+---
+
+# Trading diary: Wednesday, December 09, 2026
+
+## 09:46 ET · PAPER
+**Skipped the whole day: date is in config blackout_dates (FOMC/CPI/NFP/etc.)**
+
 
 ---
 
