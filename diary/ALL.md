@@ -78,6 +78,10 @@ Newest day first. 19 day(s) logged.
 **Skipped the whole day: date is in config blackout_dates (FOMC/CPI/NFP/etc.)**
 
 
+## 14:16 ET · PAPER
+**Skipped the whole day: date is in config blackout_dates (FOMC/CPI/NFP/etc.)**
+
+
 ---
 
 # Trading diary: Tuesday, December 08, 2026
