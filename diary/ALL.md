@@ -348,6 +348,24 @@ No setup forming: GOOGL, TSLA
 
 No setup forming: GOOGL, TSLA
 
+## 14:31 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: pullback broke back through the key level; setup invalid
+- **QQQ**: no entry: pullback broke back through the key level; setup invalid
+- **AAPL**: no entry: pullback broke back through the key level; setup invalid
+- **MSFT**: no entry: pullback broke back through the key level; setup invalid
+- **NVDA**: no entry: pullback broke back through the key level; setup invalid
+- **AMD**: no entry: pullback only 21% deep so far (needs 30%+)
+- **AMZN**: no entry: pullback broke back through the key level; setup invalid
+- **META**: no entry: fresh breakout; correction has not started yet
+
+No setup forming: GOOGL, TSLA
+
 ---
 
 # Trading diary: Thursday, December 10, 2026
