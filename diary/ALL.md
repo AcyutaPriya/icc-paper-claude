@@ -416,6 +416,10 @@ No setup forming: AAPL, AMZN
 
 No setup forming: AAPL, MSFT, AMZN
 
+## 15:16 ET · PAPER
+**Skipped: Within the last 45 min of the session; no new entries.**
+
+
 ---
 
 # Trading diary: Friday, December 11, 2026
