@@ -99,6 +99,25 @@ No setup forming: AMZN
 
 No setup forming: AMZN
 
+## 11:01 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: pullback broke back through the key level; setup invalid
+- **QQQ**: no entry: correction under way; waiting for more 15m bars
+- **AAPL**: no entry: pullback broke back through the key level; setup invalid
+- **MSFT**: no entry: pullback broke back through the key level; setup invalid
+- **NVDA**: no entry: pullback broke back through the key level; setup invalid
+- **AMD**: no entry: pullback broke back through the key level; setup invalid
+- **META**: no entry: correction under way; waiting for more 15m bars
+- **GOOGL**: no entry: correction under way; waiting for more 15m bars
+- **TSLA**: no entry: pullback only 28% deep so far (needs 30%+)
+
+No setup forming: AMZN
+
 ---
 
 # Trading diary: Friday, December 11, 2026
