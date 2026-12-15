@@ -363,6 +363,10 @@ No setup forming: SPY, AAPL, MSFT, NVDA
 
 No setup forming: SPY, AAPL, MSFT, NVDA
 
+## 15:16 ET · PAPER
+**Skipped: Within the last 45 min of the session; no new entries.**
+
+
 ---
 
 # Trading diary: Monday, December 14, 2026
