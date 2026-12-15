@@ -23,6 +23,23 @@ Newest day first. 23 day(s) logged.
 
 No setup forming: SPY, AAPL, MSFT
 
+## 10:01 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **QQQ**: no entry: pullback broke back through the key level; setup invalid
+- **NVDA**: no entry: pullback broke back through the key level; setup invalid
+- **AMD**: no entry: pullback broke back through the key level; setup invalid
+- **AMZN**: no entry: fresh breakout; correction has not started yet
+- **META**: no entry: pullback broke back through the key level; setup invalid
+- **GOOGL**: no entry: pullback broke back through the key level; setup invalid
+- **TSLA**: no entry: fresh breakout; correction has not started yet
+
+No setup forming: SPY, AAPL, MSFT
+
 ---
 
 # Trading diary: Monday, December 14, 2026
