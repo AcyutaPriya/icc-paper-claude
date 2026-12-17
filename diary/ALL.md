@@ -212,6 +212,24 @@ No setup forming: AAPL
 - **GOOGL**: no entry: fresh breakout; correction has not started yet
 - **TSLA**: no entry: correction under way; waiting for more 15m bars
 
+## 12:31 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: fresh breakout; correction has not started yet
+- **QQQ**: no entry: fresh breakout; correction has not started yet
+- **AAPL**: no entry: fresh breakout; correction has not started yet
+- **MSFT**: no entry: fresh breakout; correction has not started yet
+- **NVDA**: no entry: fresh breakout; correction has not started yet
+- **AMD**: no entry: fresh breakout; correction has not started yet
+- **AMZN**: no entry: pullback only 24% deep so far (needs 30%+)
+- **META**: no entry: 0/2 touches of the key zone; waiting
+- **GOOGL**: no entry: fresh breakout; correction has not started yet
+- **TSLA**: no entry: 0/2 touches of the key zone; waiting
+
 ---
 
 # Trading diary: Wednesday, December 16, 2026
