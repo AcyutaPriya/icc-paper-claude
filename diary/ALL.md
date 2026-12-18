@@ -348,6 +348,24 @@ Newest day first. 26 day(s) logged.
 - **GOOGL**: no entry: fresh breakout; correction has not started yet
 - **TSLA**: no entry: pullback only 25% deep so far (needs 30%+)
 
+## 14:31 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: pullback only 8% deep so far (needs 30%+)
+- **QQQ**: no entry: pullback only 19% deep so far (needs 30%+)
+- **AAPL**: no entry: pullback only 16% deep so far (needs 30%+)
+- **MSFT**: no entry: pullback only 26% deep so far (needs 30%+)
+- **NVDA**: no entry: pullback only 22% deep so far (needs 30%+)
+- **AMD**: no entry: fresh breakout; correction has not started yet
+- **AMZN**: no entry: fresh breakout; correction has not started yet
+- **META**: no entry: 1/2 touches of the key zone; waiting
+- **GOOGL**: no entry: fresh breakout; correction has not started yet
+- **TSLA**: no entry: pullback only 25% deep so far (needs 30%+)
+
 ---
 
 # Trading diary: Thursday, December 17, 2026
