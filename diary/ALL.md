@@ -240,6 +240,24 @@ Newest day first. 28 day(s) logged.
 - **GOOGL**: no entry: 0/2 touches of the key zone; waiting
 - **TSLA**: no entry: 1/2 touches of the key zone; waiting
 
+## 13:01 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: pullback broke back through the key level; setup invalid
+- **QQQ**: no entry: 0/2 touches of the key zone; waiting
+- **AAPL**: no entry: 0/2 touches of the key zone; waiting
+- **MSFT**: no entry: 0/2 touches of the key zone; waiting
+- **NVDA**: no entry: 0/2 touches of the key zone; waiting
+- **AMD**: no entry: 0/2 touches of the key zone; waiting
+- **AMZN**: no entry: 1/2 touches of the key zone; waiting
+- **META**: no entry: 0/2 touches of the key zone; waiting
+- **GOOGL**: no entry: 0/2 touches of the key zone; waiting
+- **TSLA**: no entry: 1/2 touches of the key zone; waiting
+
 ---
 
 # Trading diary: Monday, December 21, 2026
