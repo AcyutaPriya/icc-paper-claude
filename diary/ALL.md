@@ -1,6 +1,14 @@
 # Trading diary: all entries
 
-Newest day first. 29 day(s) logged.
+Newest day first. 30 day(s) logged.
+
+---
+
+# Trading diary: Thursday, December 24, 2026
+
+## 09:46 ET · PAPER
+**Skipped the whole day: early close today (13:00:00)**
+
 
 ---
 
