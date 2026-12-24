@@ -91,6 +91,11 @@ Newest day first. 30 day(s) logged.
 
 - Next open: Monday Dec 28, 09:30 AM ET
 
+## 14:31 ET · PAPER
+**Market closed: nothing to do**
+
+- Next open: Monday Dec 28, 09:30 AM ET
+
 ---
 
 # Trading diary: Wednesday, December 23, 2026
