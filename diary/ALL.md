@@ -1,6 +1,15 @@
 # Trading diary: all entries
 
-Newest day first. 30 day(s) logged.
+Newest day first. 31 day(s) logged.
+
+---
+
+# Trading diary: Friday, December 25, 2026
+
+## 09:46 ET · PAPER
+**Market closed: nothing to do**
+
+- Next open: Monday Dec 28, 09:30 AM ET
 
 ---
 
