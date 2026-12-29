@@ -384,6 +384,24 @@ Newest day first. 33 day(s) logged.
 - **GOOGL**: no entry: pullback broke back through the key level; setup invalid
 - **TSLA**: no entry: pullback broke back through the key level; setup invalid
 
+## 15:01 ET · PAPER
+**No trades: nothing qualified this run**
+
+- Day filter: clear (open session, not a blackout date)
+- Account: equity $500.00, 0 open position(s), 3 slot(s) and 3 trade(s) left today
+
+**Looked at**
+- **SPY**: no entry: 0/2 touches of the key zone; waiting
+- **QQQ**: no entry: pullback broke back through the key level; setup invalid
+- **AAPL**: no entry: pullback broke back through the key level; setup invalid
+- **MSFT**: no entry: touched the zone; waiting for the bounce to develop
+- **NVDA**: no entry: 0/2 touches of the key zone; waiting
+- **AMD**: no entry: pullback broke back through the key level; setup invalid
+- **AMZN**: no entry: zone touched enough; waiting for a 15m close above the trigger high
+- **META**: no entry: pullback broke back through the key level; setup invalid
+- **GOOGL**: no entry: pullback broke back through the key level; setup invalid
+- **TSLA**: no entry: pullback broke back through the key level; setup invalid
+
 ---
 
 # Trading diary: Monday, December 28, 2026
