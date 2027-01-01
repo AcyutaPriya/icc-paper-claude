@@ -1,6 +1,15 @@
 # Trading diary: all entries
 
-Newest day first. 35 day(s) logged.
+Newest day first. 36 day(s) logged.
+
+---
+
+# Trading diary: Friday, January 01, 2027
+
+## 09:46 ET · PAPER
+**Market closed: nothing to do**
+
+- Next open: Monday Jan 04, 09:30 AM ET
 
 ---
 
